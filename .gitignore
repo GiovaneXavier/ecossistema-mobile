@@ -1,0 +1,17 @@
+# Repos Android individuais (cada um tem seu proprio git)
+Hugginn_mobile/
+Hugginn_mobile_qr_code/
+huginn-core-credential/
+heimdall_NFC/
+
+# Outros sistemas do ecossistema (fora do escopo Android)
+heimdall-backend/
+odin-admin/
+
+# Venv temporario gerado pelo script DOCX
+*.venv
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
